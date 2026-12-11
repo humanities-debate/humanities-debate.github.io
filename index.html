@@ -21,6 +21,7 @@
       <a class="wordmark" href="./index.html" aria-label="Humanities Debate 홈"><span class="wordmark-symbol" aria-hidden="true">H.</span>Humanities Debate</a>
       <nav aria-label="주요 메뉴">
         <a href="#features">프로그램 소개</a>
+        <a href="#technology">기술 및 개발</a>
         <a href="./guide.html">설치 및 사용 방법</a>
         <a href="./guide.html#before-download" class="nav-download">다운로드</a>
       </nav>
@@ -57,6 +58,37 @@
         </div>
         <figcaption id="demo-caption"><strong>실제 프로그램 시연 · 약 1분</strong><span>AI 3명과의 실제 토론, 사용자 질문, 100점 피드백까지 확인해보세요.</span><span class="demo-notice">대기 구간은 편집했으며, 사용자 발언은 텍스트 입력으로 시연했습니다. 무음 · 화면 자막 포함</span><p class="demo-status" data-demo-status role="status"></p></figcaption>
       </figure>
+    </section>
+
+    <section class="problem-section container" id="why" aria-labelledby="problem-title">
+      <div class="problem-intro">
+        <p class="eyebrow">만들게 된 이유</p>
+        <h2 id="problem-title">혼자서는 준비하기 어려운<br>인문학 토론 면접</h2>
+        <p>답변을 준비하는 것과, 다른 사람의 의견에 바로 답하는 것은 다릅니다. 다양한 관점을 이해하고 예상하지 못한 반론에 내 생각을 전하는 경험을 혼자 재현하기는 어렵습니다.</p>
+      </div>
+      <ol class="problem-list">
+        <li class="problem-primary">
+          <span class="problem-number">01</span>
+          <p class="problem-motive">이 프로젝트의 출발점</p>
+          <h3>함께 연습할 상대가 없습니다.</h3>
+          <p>상대를 구하고 여러 사람의 시간과 장소를 맞추는 일부터 쉽지 않습니다. 연습하고 싶은 순간에, 원하는 만큼 반복하기도 어렵습니다.</p>
+        </li>
+        <li>
+          <span class="problem-number">02</span>
+          <h3>예상 밖의 반론을 연습하기 어렵습니다.</h3>
+          <p>혼자 답변을 쓰거나 AI와 일대일로 대화하는 것만으로는, 여러 참가자의 다른 의견에 즉각 대응하는 경험을 충분히 만들기 어렵습니다.</p>
+        </li>
+        <li>
+          <span class="problem-number">03</span>
+          <h3>내 발언을 정확히 돌아보기 어렵습니다.</h3>
+          <p>기억에만 의존하면 근거가 부족했던 말이나 놓친 반론을 찾기 어렵습니다. 실제로 무엇을 말했는지부터 다시 확인할 수 있어야 합니다.</p>
+        </li>
+      </ol>
+      <div class="problem-solution">
+        <h3>이제 토론 상대를 구하지 않아도 됩니다.</h3>
+        <p>AI 참가자 3명과 원하는 시간에 음성 기반 자유토론을 진행하고, 실제 발언 기록을 바탕으로 피드백을 확인하세요. 혼자서도 반복할 수 있는 토론 연습 환경을 제공합니다.</p>
+        <a class="text-link" href="#features">어떻게 연습하는지 살펴보기</a>
+      </div>
     </section>
 
     <section class="features-section" id="features" aria-labelledby="features-title">
@@ -99,6 +131,99 @@
     <section class="help-section container" id="installation" aria-labelledby="installation-title">
       <div class="help-intro"><p class="eyebrow">처음부터 차근차근</p><h2 id="installation-title">설치 및 사용 방법</h2><p>Windows 프로그램 설치가 처음이어도 괜찮습니다.<br>파일 확인부터 기록 보기까지 8단계로 안내합니다.</p><a class="site-button" href="./guide.html">단계별 설치 안내 보기 <span aria-hidden="true">→</span></a></div>
       <ol class="help-steps"><li><span>01—02</span><strong>파일 다운로드와 Chrome 확인</strong><p>확인된 출처에서 받고 실행 환경을 준비합니다.</p></li><li><span>03—04</span><strong>보안 확인 후 설치</strong><p>경고를 살피고 해시 비교와 Defender 검사를 진행합니다.</p></li><li><span>05—06</span><strong>개인 계정 연결과 마이크 허용</strong><p>직접 로그인하고 Windows·Chrome 권한을 확인합니다.</p></li><li><span>07—08</span><strong>토론 참여와 기록·피드백 확인</strong><p>주제를 고르고 발언한 뒤 내 대화를 돌아봅니다.</p></li></ol>
+    </section>
+
+    <section class="technology-section" id="technology" aria-labelledby="technology-title">
+      <div class="container">
+        <div class="technology-intro">
+          <p class="eyebrow">기술 및 개발</p>
+          <h2 id="technology-title">자유토론이 이어지도록,<br>흐름까지 설계했습니다.</h2>
+          <p>여러 참가자가 대화하려면 답변 생성뿐 아니라 누구의 차례인지, 언제 사용자가 개입하는지, 어떤 발언을 기억할지도 함께 다뤄야 합니다.</p>
+          <p class="technology-version">현재 공개된 Chrome 기반 Windows v1.0.0의 구현을 기준으로 설명합니다.</p>
+        </div>
+
+        <figure class="architecture" aria-labelledby="architecture-title" aria-describedby="architecture-caption architecture-note">
+          <h3 id="architecture-title">입력부터 토론, 복기까지</h3>
+          <div class="architecture-body">
+            <div class="architecture-local">
+              <p class="architecture-label">내 Windows PC</p>
+              <ol class="local-flow">
+                <li><strong>음성 또는 텍스트 입력</strong><p>음성은 Chrome에서 텍스트로 변환하고, 직접 입력한 글도 같은 발언 흐름으로 연결합니다.</p></li>
+                <li><strong>토론 진행 제어</strong><p>사용자 차례, 다음 AI 참가자, 준비 시간과 요청 취소를 관리합니다.</p></li>
+                <li><strong>AI 발언 표시와 다음 상호작용</strong><p>승인된 발언을 표시합니다. 사용자는 질문·반박으로 개입하고, AI들도 앞선 의견을 이어갑니다.</p></li>
+                <li><strong>확정 발언 기록 보존</strong><p>종료 후 전체 기록을 다시 읽고, 원할 때 AI 피드백을 요청합니다.</p></li>
+              </ol>
+            </div>
+            <div class="architecture-bridge" aria-label="토론 중에는 주제와 이력을 보내 AI 발언을 받고, 종료 후에는 기록을 보내 분석 결과를 받습니다.">
+              <span>주제·대화 이력</span><span class="architecture-direction" aria-hidden="true">⇄</span><span>발언·분석 결과</span>
+            </div>
+            <div class="architecture-external">
+              <p class="architecture-label">외부 AI 서비스</p>
+              <h4>OpenAI Responses API</h4>
+              <div class="external-task"><strong>토론 중: 이번 참가자의 발언 생성</strong><p>김지훈·이서연·박민수 중 선택된 한 명의 성향, 입장, 필요한 대화 맥락을 전달합니다.</p></div>
+              <div class="external-task"><strong>종료 후: 기록에 근거한 AI 분석</strong><p>확정 발언과 발언 ID를 바탕으로 항목별 평가와 개선 예시를 생성합니다.</p></div>
+              <p class="architecture-auth">본인 ChatGPT 계정의 공식 로그인·구독 사용 동의로 연결합니다.</p>
+            </div>
+          </div>
+          <figcaption id="architecture-caption">AI 발언 표시 후 다시 입력·진행 단계로 이어집니다. 토론 종료 후의 분석은 사용자가 별도로 요청하며, 저장된 기록을 읽는 것만으로 AI를 호출하지 않습니다.</figcaption>
+        </figure>
+        <p class="architecture-note" id="architecture-note">AI 토론·분석 내용은 OpenAI로 전송되며, Chrome 음성 인식도 온라인 서비스를 사용할 수 있습니다. 로컬 실행 프로그램이지만 모든 처리가 오프라인에서 이루어지는 것은 아닙니다.</p>
+
+        <div class="technical-design" aria-labelledby="design-title">
+          <div class="technical-heading"><h3 id="design-title">대화를 이어가기 위해 해결한 문제들</h3><p>각 항목을 펼치면 실제 구현 방식을 볼 수 있습니다.</p></div>
+          <div class="design-list">
+            <details class="design-detail" open>
+              <summary><strong>말투뿐 아니라, 관점과 근거가 다른 세 참가자</strong><span>같은 답을 바꿔 말하는 대화에서 벗어나기 위한 맥락 관리</span></summary>
+              <div class="design-content"><p>말투만 다르면 같은 근거를 반복하기 쉽습니다. 참가자별 성향과 주제별 초기 입장을 구성하고, 최근 발언 원문과 필요한 과거 근거, 현재 논점 및 실제 채택된 발언의 기여 기록을 다음 요청에 전달합니다. 첫 발언은 배정한 입장과 실제 주장이 맞는지도 확인합니다.</p><p class="design-value">반론에 답했는지와 상대를 설득했는지를 구분해, 남은 논점을 이어가는 연습을 돕습니다. 이후의 타당한 동의나 입장 수정은 허용합니다.</p><p class="implementation-reference">구현: <code>buildContext</code>, <code>discussionFocus</code>, <code>AcceptedContribution</code></p></div>
+            </details>
+            <details class="design-detail">
+              <summary><strong>질문받은 참가자가 먼저 답하도록</strong><span>고정 순서와 특정 참가자의 독점을 함께 피하는 발언자 선택</span></summary>
+              <div class="design-content"><p>이름을 부른 질문이나 직전 주장에 대한 분명한 반문은 해당 AI에게 우선 연결합니다. 대상이 모호하거나 전체에게 묻는 경우에는 발언 횟수와 직전 발언자를 고려한 기존 균형 정책을 사용합니다. 질문 대상은 이름·표현·관련 단어에 기반한 보수적인 규칙으로 추정합니다.</p><p class="design-value">누구에게 물었는지와 그 주장의 맥락을 함께 전달해, 질문과 답변이 연결되도록 돕습니다. 모든 간접 질문의 의미를 정확히 판별한다고 보장하지는 않습니다.</p><p class="implementation-reference">구현: <code>selectNextSpeaker</code>, <code>userReplyTarget</code></p></div>
+            </details>
+            <details class="design-detail">
+              <summary><strong>사용자가 말하기 시작하면 AI는 기다리도록</strong><span>타이머·생성 요청·늦은 응답이 사용자 발언과 충돌하는 문제 방지</span></summary>
+              <div class="design-content"><p>사용자 발언 시작 시 예약 타이머를 정리하고 진행 중 요청의 취소를 시도합니다. 취소 후에도 늦게 도착할 수 있는 결과는 요청 세대 번호와 현재 상태를 다시 확인해 폐기합니다. 사용자 발언 중에는 새 AI 발언을 표시하지 않습니다.</p><p class="design-value">AI 준비 중에도 원하는 순간에 개입할 수 있습니다. 확정된 사용자 발언이 기록된 뒤에는 읽기 대기를 추가하지 않고 최신 맥락으로 AI 준비를 시작합니다.</p><p class="implementation-reference">구현: <code>AbortController</code>, <code>generationId</code>, <code>scheduleTurn</code></p></div>
+            </details>
+            <details class="design-detail">
+              <summary><strong>실전 모드에서 가려도, 원문은 그대로 보존</strong><span>토론 중의 정보 제한과 종료 후의 전체 복기를 분리</span></summary>
+              <div class="design-content"><p>일반 모드는 참가자별 최근 발언을 보여줍니다. 실전 블라인드 모드는 새 발언이 시작되면 이전 발언을 화면에서 가리지만, 시간순 확정 이력은 삭제하지 않습니다. 임시 음성 인식 결과나 취소된 AI 응답은 최종 기록에 넣지 않습니다.</p><p class="design-value">토론 중에는 제한된 정보를 기억하며 대응하고, 종료 후에는 가려졌던 발언까지 다시 확인할 수 있습니다. 실제 면접과 동일한 환경을 보장하는 기능은 아닙니다.</p><p class="implementation-reference">구현: <code>participantView</code>, <code>completedRecord</code></p></div>
+            </details>
+            <details class="design-detail">
+              <summary><strong>총평보다, 실제로 한 말에 연결되는 피드백</strong><span>근거가 없는 인용과 평가를 줄이기 위한 발언 ID 검증</span></summary>
+              <div class="design-content"><p>분석에는 확정된 토론 기록과 발언 ID를 전달합니다. 반환된 근거가 실제 사용자 발언인지, 반박 대상이 그보다 앞선 AI 발언인지 검사합니다. 화면에서는 검증한 ID로 원문을 찾아 보여주며, 발언이나 근거가 부족하면 평가를 보류합니다.</p><p class="design-value">논리성·반박 능력·상호작용·기여도·표현력에 대한 AI 평가와 개선 예시를 원문과 함께 비교할 수 있습니다. 100점 점수는 연습용 참고 지표이며 전문 면접관의 평가나 채용 결과 예측이 아닙니다.</p><p class="implementation-reference">구현: <code>validateFeedbackContent</code>, <code>insufficientEvidence</code></p></div>
+            </details>
+            <details class="design-detail">
+              <summary><strong>본인 계정 연결과 내 PC의 기록 관리</strong><span>AI 호출 자격과 토론 기록의 저장 경계를 분리</span></summary>
+              <div class="design-content"><p>공식 Sign in with ChatGPT 로그인·구독 사용 동의를 거치며, 인증 토큰은 Electron 측 Windows DPAPI 보호 저장소에서 처리합니다. 검증된 계정·등록 ID를 기준으로 Chrome 저장 영역을 나누고, 토론 원문과 평가 결과는 해당 프로필의 localStorage에 JSON으로 보관합니다.</p><p class="design-value">과거 기록을 다시 읽고 개별 삭제·백업·복원할 수 있습니다. 토론 기록과 백업은 별도 암호화 금고가 아니며, 로그아웃이나 프로그램 제거가 기록의 자동 삭제를 뜻하지 않습니다.</p><p class="implementation-reference">구현: <code>accountScope</code>, <code>createLocalRecordRepository</code></p></div>
+            </details>
+          </div>
+        </div>
+
+        <div class="technology-stack" aria-labelledby="stack-title">
+          <div class="technical-heading"><h3 id="stack-title">기술마다 맡은 역할</h3><p>현재 배포판에서 실제 사용하는 구성입니다.</p></div>
+          <table>
+            <caption class="visually-hidden">Humanities Debate v1.0.0의 기술 스택과 역할</caption>
+            <thead><tr><th scope="col">영역</th><th scope="col">사용 기술과 역할</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">프론트엔드</th><td><strong>React, TypeScript</strong><p>고정 4인 화면과 입력·모드·기록 UI를 구성하고, 토론 상태와 자료형을 관리합니다.</p></td></tr>
+              <tr><th scope="row">데스크톱 실행</th><td><strong>Electron, Node.js, Google Chrome</strong><p>Electron이 인증·실행 수명을 관리하고 Node.js 기반 로컬 서버를 시작합니다. Chrome 앱 창이 실제 토론 화면을 표시합니다.</p></td></tr>
+              <tr><th scope="row">AI 및 계정 연동</th><td><strong>Sign in with ChatGPT DevKit, OpenAI Responses API</strong><p>본인 계정의 OAuth 인증·동의로 요청합니다. 계정에서 지원하는 모델 목록을 확인하고 일반·심화 설정을 실제 호출에 적용합니다.</p></td></tr>
+              <tr><th scope="row">음성 인식</th><td><strong>Chrome Web Speech API</strong><p>한국어 <code>ko-KR</code> 인식의 중간·확정 결과를 구분합니다. 인식이 어렵다면 텍스트로 이어서 입력할 수 있습니다.</p></td></tr>
+              <tr><th scope="row">데이터 관리</th><td><strong>JSON, localStorage, Windows DPAPI</strong><p>확정 토론·평가를 버전 있는 로컬 기록으로 관리합니다. DPAPI 보호 대상은 인증정보이며, 토론 JSON 전체를 암호화하는 방식은 아닙니다.</p></td></tr>
+              <tr><th scope="row">빌드 및 배포</th><td><strong>Vite, TypeScript, esbuild, electron-builder, NSIS</strong><p>화면·서버 자산을 빌드하고 Windows x64 설치 파일로 묶습니다. 공개 소스와 설치 파일은 GitHub Releases에서 제공합니다.</p></td></tr>
+              <tr><th scope="row">홈페이지 호스팅</th><td><strong>HTML, CSS, JavaScript, GitHub Pages</strong><p>이 홈페이지는 앱과 독립된 정적 사이트입니다. 다운로드 횟수는 공개 GitHub API의 실제 Release 수치를 조회합니다.</p></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="technology-difference" aria-labelledby="difference-title">
+          <h3 id="difference-title">한 번의 답변보다, 토론의 흐름을 연습합니다.</h3>
+          <p>세 참가자의 관점, 발언 순서, 사용자의 실시간 개입, 정보가 가려지는 연습 모드와 원문 기반 복기를 하나의 세션으로 연결했습니다. 여러 의견 사이에서 내 생각을 전하고 다시 점검하는 과정에 초점을 맞춥니다.</p>
+          <p class="technology-limits">AI의 발언·반론·평가에는 오류나 반복이 있을 수 있습니다. 생성 품질이나 학습 효과를 보장하지 않으며 실제 면접과 전문 평가를 대체하지 않습니다.</p>
+          <a class="text-link" href="https://github.com/humanities-debate/humanities-debate" target="_blank" rel="noopener noreferrer">공개 소스와 릴리스 보기</a>
+          <a class="text-link" href="./guide.html#privacy-data">개인정보·음성·기록 안내</a>
+        </aside>
+      </div>
     </section>
 
     <section class="faq-link-section container" aria-labelledby="help-title"><div><h2 id="help-title">설치나 사용 중 막혔나요?</h2><p>Chrome·마이크·로그인·사용량·기록 저장·제거 방법을 확인하세요.</p></div><a class="text-link" href="./guide.html#guide-faq">문제 해결 FAQ <span aria-hidden="true">→</span></a></section>
